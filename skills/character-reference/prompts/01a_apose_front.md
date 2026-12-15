@@ -1,6 +1,6 @@
 # Stage 2A · Strict-front A-pose sheet — the workhorse
 
-**Model:** any image tool available to you (see `references/images.md`). In our tests both Nano Banana and GPT-Image held strict front views well.
+**Model:** GPT Image 2 in Tripo3D Agentic Canvas. See `references/images.md` for the request format.
 **Resolution:** the largest the tool gives, ideally 2048 px on the long side (if the tool gives less, e.g. 1024×1536, use it as is, never upscale)
 **Aspect:** portrait 2:3 for a single full-body view (the figure in A-pose is ~0.66 wide to tall, so portrait gives ~50 % more pixels per height than a square); 1:1 is acceptable
 **Reference:** the user's input character image

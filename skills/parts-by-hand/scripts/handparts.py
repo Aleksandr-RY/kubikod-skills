@@ -1218,7 +1218,7 @@ def render_views(objs, path, yaws=(0, 90, 180, 270), el=8, res=480, cols=2, engi
 
 def ortho_shot(objs, path, side='front', px=1024, pad=1.05):
     """кадр спереди/сзади в известных метрах - подложка для маски и для картинки-проекции. Пишет рядом <path>.json с rect.
-    Нарисованное поверх этого кадра (своим инструментом картинок) ложится обратно через f_mask / project_material с тем же rect."""
+    Нарисованное поверх этого кадра (в Tripo3D Agentic Canvas) ложится обратно через f_mask / project_material с тем же rect."""
     P = np.concatenate([F.V(o) for o in objs]); lo, hi = P.min(0), P.max(0); cx, cz = (lo[0] + hi[0]) / 2, (lo[2] + hi[2]) / 2
     S = float(max(hi[0] - lo[0], hi[2] - lo[2])) * pad; rect = (cx - S / 2, cz - S / 2, cx + S / 2, cz + S / 2)
     render_views(objs, path, yaws=(0 if side == 'front' else 180,), el=0, res=px, cols=1, engine='WORKBENCH', center=(cx, (lo[1] + hi[1]) / 2, cz), size=S)

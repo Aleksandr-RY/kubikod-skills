@@ -1,0 +1,12 @@
+{
+ "port": 8291,
+ "data_dir": "bridge-data",
+ "tts_model": "eleven_multilingual_v2",
+ "accounting": "subscription",
+ "prices": {"sfx_per_second": 10, "sfx_auto": 300},
+ "voices": {"hide_own": true, "hide_names": [], "standard_rate_only": true},
+ "agents": {
+  "alpha": {"pass": "замени-на-длинный-случайный-пропуск-1", "limit": 2500, "dirs": ["work/alpha"]},
+  "beta":  {"pass": "замени-на-длинный-случайный-пропуск-2", "limit": 1000, "dirs": ["work/beta", "work/shared-sfx"]}
+ }
+}
