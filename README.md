@@ -129,4 +129,4 @@ claude plugin marketplace add Ramadan95/kubikod-skills && claude plugin install 
 ## Канал
 
 - YouTube: [@kubikod_studio](https://www.youtube.com/@kubikod_studio)
-- Telegram: [@kubikod_studio](https://t.me/kubikod_studio)
+- Telegram: [@kubikod_studio](https://t.me/+InXj6N08jgBjZTAy)
